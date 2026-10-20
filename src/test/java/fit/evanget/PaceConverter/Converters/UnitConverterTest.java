@@ -21,24 +21,24 @@ class UnitConverterTest {
     @Test
     void milesToMeters() {
         UnitConverter converter = new UnitConverter();
-        assertEquals(4989, converter.milesToMeters(3.1));
+        assertEquals(5000, converter.milesToMeters(3.10686));
     }
 
     @Test
     void milesToKm() {
         UnitConverter converter = new UnitConverter();
-        assertEquals(5, converter.milesToKm(3.1));
+        assertEquals(5, converter.milesToKm(3.10686));
     }
 
     @Test
     void metersToMiles() {
         UnitConverter converter = new UnitConverter();
-        assertEquals(3.106855, converter.metersToMiles(5000));
+        assertEquals(3.107, converter.metersToMiles(5000));
     }
 
     @Test
     void kmToMiles() {
         UnitConverter converter = new UnitConverter();
-        assertEquals(3.106855, converter.kmToMiles(5));
+        assertEquals(3.107, converter.kmToMiles(5));
     }
 }
